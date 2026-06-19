@@ -14,8 +14,9 @@
         /* Navigation */
         nav {
             display: flex;
-            justify-content: space-between;
+            justify-content: center;
             align-items: center;
+            flex-wrap: wrap;
             padding: 30px 60px;
             background-color: transparent;
             position: sticky;
@@ -23,6 +24,7 @@
             z-index: 100;
             background: rgba(240, 244, 248, 0.95);
             backdrop-filter: blur(10px);
+            gap: 40px;
         }
 
         .logo {
@@ -502,8 +504,9 @@
         @media (max-width: 768px) {
             nav {
                 flex-direction: column;
-                gap: 20px;
+                gap: 15px;
                 padding: 20px;
+                justify-content: center;
             }
 
             .nav-links {
